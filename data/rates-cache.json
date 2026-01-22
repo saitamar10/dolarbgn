@@ -1,0 +1,41 @@
+{
+  "rates": {
+    "USD": {
+      "code": "USD",
+      "name": "Amerikan Doları",
+      "buying": 43.1502,
+      "selling": 43.4098,
+      "previousClose": 43.0794,
+      "dayHigh": 43.6269,
+      "dayLow": 42.9344,
+      "changePercent": 0.77,
+      "direction": "up",
+      "lastUpdate": "2026-01-21T21:47:28.435Z"
+    },
+    "EUR": {
+      "code": "EUR",
+      "name": "Euro",
+      "buying": 36.8071,
+      "selling": 37.0286,
+      "previousClose": 36.8155,
+      "dayHigh": 37.2137,
+      "dayLow": 36.6231,
+      "changePercent": 0.58,
+      "direction": "up",
+      "lastUpdate": "2026-01-21T21:47:28.435Z"
+    },
+    "GBP": {
+      "code": "GBP",
+      "name": "İngiliz Sterlini",
+      "buying": 32.1037,
+      "selling": 32.2969,
+      "previousClose": 32.2513,
+      "dayHigh": 32.4584,
+      "dayLow": 31.9432,
+      "changePercent": 0.14,
+      "direction": "up",
+      "lastUpdate": "2026-01-21T21:47:28.435Z"
+    }
+  },
+  "lastFetch": 1769032048436
+}

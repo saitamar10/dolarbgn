@@ -1,0 +1,2 @@
+﻿origin	https://github.com/saitamar10/dolarbugun.git (fetch)
+origin	https://github.com/saitamar10/dolarbugun.git (push)

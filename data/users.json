@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "email": "info@dolarbugun.com",
+      "passwordHash": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+      "name": "Admin",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "lastLogin": null,
+      "mustChangePassword": true
+    }
+  ],
+  "loginAttempts": {}
+}

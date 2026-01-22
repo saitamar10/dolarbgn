@@ -1,0 +1,19 @@
+{
+  "prices": {
+    "onsUsd": 4835.6,
+    "onsTry": 209912.43,
+    "gramTry": 6748.84,
+    "ceyrekTry": 12046.67,
+    "yarimTry": 24093.35,
+    "tamTry": 48186.69,
+    "cumhuriyetTry": 49673.59,
+    "ata5Try": 240933.45,
+    "previousClose": 6748.84,
+    "dayHigh": 6782.58,
+    "dayLow": 6715.1,
+    "changePercent": 0,
+    "direction": "stable",
+    "lastUpdate": "2026-01-21T21:44:48.096Z"
+  },
+  "lastFetch": 1769031888096
+}

@@ -1,0 +1,44 @@
+{
+  "site": {
+    "name": "DolarBugun",
+    "url": "https://dolarbugun.com",
+    "description": "Güncel dolar kuru, euro, altın fiyatları ve ekonomi haberleri",
+    "logo": "/images/logo.png",
+    "favicon": "/favicon.ico",
+    "defaultAuthor": "DolarBugun Ekonomi",
+    "placeholderImage": "https://source.unsplash.com/featured/1200x630/?finance,economy"
+  },
+  "contact": {
+    "email": "info@dolarbugun.com",
+    "phone": "",
+    "address": ""
+  },
+  "social": {
+    "twitter": "https://twitter.com/dolarbugun",
+    "facebook": "https://facebook.com/dolarbugun",
+    "instagram": "https://instagram.com/dolarbugun",
+    "youtube": "",
+    "linkedin": ""
+  },
+  "cron": {
+    "morningNewsTime": "09:00",
+    "noonNewsTime": "13:00",
+    "eveningNewsTime": "17:30",
+    "autoPublish": true,
+    "defaultCategory": "ekonomi",
+    "defaultTags": ["ekonomi", "piyasa"]
+  },
+  "api": {
+    "cacheDurationMinutes": 5,
+    "rssLimit": 50
+  },
+  "image": {
+    "defaultKeywords": {
+      "doviz": "dollar,money,currency,finance,exchange",
+      "altin": "gold,bullion,precious,metal,investment",
+      "borsa": "stock,market,trading,chart,investment",
+      "kripto": "bitcoin,cryptocurrency,blockchain,digital",
+      "ekonomi": "economy,bank,finance,business,money"
+    }
+  }
+}

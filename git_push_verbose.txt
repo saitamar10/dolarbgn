@@ -1,0 +1,16 @@
+﻿git : POST git-receive-pack 
+(chunked)
+At line:1 char:1
++ git push -v origin main 2>
+&1 | Out-File -Encoding utf8
+ git_push_verbo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo          
+    : NotSpecified: (POST   
+  git-receive-pack (chunk   
+ ed):String) [], RemoteE    
+xception
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
